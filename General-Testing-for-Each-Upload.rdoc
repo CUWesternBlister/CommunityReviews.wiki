@@ -1,4 +1,4 @@
-------------------------------------------------------General tests to go through before each release and cherry pick from for each pull request test-----------------------------------------------------------
+--------------------General tests to go through before each release and cherry pick from for each pull request test---------------------------
 - Last Updated: 3/7/2023
 
 - Must pass something to check when questions have a (*) symbol.
