@@ -1,7 +1,7 @@
 --------------------General tests to go through before each release and cherry pick from for each pull request test---------------------------
 - Last Updated: 3/7/2023
 
-- Must pass something to check when questions have a * symbol.
+- Must pass something to check when questions have a * symbol in front of them.
 
 1. Deactivate Current Plugin
     a. *Check BCR Tables <br>
