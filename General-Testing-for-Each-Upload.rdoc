@@ -1,0 +1,33 @@
+------------------------------------------------------General tests to go through before each release and cherry pick from for each pull request test-----------------------------------------------------------
+- Last Updated: 3/7/2023
+
+- Must pass something to check when questions have a (*) symbol.
+
+1. Deactivate Current Plugin
+    a. *Check BCR Tables <br>
+2. Upload Updated Plugin
+3. Activate Plugin
+    a. *Check BCR Tables
+4. Write one of each review split between two users
+    a. Blank Test User
+        - logout of admin account and go to homepage
+        - Try to access inaccessible page
+        - *Check if you are prompted with validation page
+        - *Create a new Word Press account for the site (Register not login) and check for correct redirects
+        - *Write a review for half of the review types and make sure you are prompted with profile information form before writing a review
+        - *Make sure all of the reviews you just wrote show up in both the main feed and the profile feed
+        - *View each review and make sure display is showing up correctly depending on review type
+    b. Existing User
+        - logout of new blank test user and go to homepage
+        - try to access a different inaccessible page
+        - *Check if you are prompted with validation page
+        - login with an existing user (That already has profile information filled out)
+        - *write the other half of the reviews (reviews not written by Blank Test User) and make sure you don't have to refill out the profile form
+        - *Make sure all of the reviews written by the current user show up in main feed and profile feed
+        - *View each review and make sure display is showing up correctly depending on review type
+        - *Edit the profile information of the current user and make sure it works
+        - *Write one more review and make sure new user info shows up in excerpt and display
+        - *Fill out a know thyself form and check those redirects
+        
+
+
