@@ -13,7 +13,7 @@
         - logout of admin account and go to homepage
         - Try to access inaccessible page
         - *Check if you are prompted with validation page
-        - *Create a new Word Press account for the site (Register not login) and check for correct redirects
+        - *Create a new WordPress account for the site (Register not login) and check for correct redirects
         - *Write a review for half of the review types and make sure you are prompted with profile information form before writing a review
         - *Make sure all of the reviews you just wrote show up in both the main feed and the profile feed
         - *View each review and make sure display is showing up correctly depending on review type
