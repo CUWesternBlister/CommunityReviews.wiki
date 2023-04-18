@@ -9,4 +9,4 @@
 > * model-year question admin field label = "title_4"
 * if title question is a conditional question: title_position#_conditional
 > * for brand title admin field label: "title_1_conditionalBrand" 
-> * for product title admin field label: "title_1_conditionalProduct"
+> * for product title admin field label: "title_2_conditionalProduct"
