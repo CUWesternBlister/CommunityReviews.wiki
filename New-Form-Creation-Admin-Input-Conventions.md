@@ -6,6 +6,7 @@
 > * Product Field(s) = "product"
 > * Model-Year Field = "model-year"
 > * Ski Length Field = "ski length"
+> * Ski Boot Size Field = "ski boot size"
 ## "Container Class" conventions (under advanced options):
 * type (css class): {title, testingConditions, multipleChoice, testimony}
 > * text field's admin field label = "testimony"
