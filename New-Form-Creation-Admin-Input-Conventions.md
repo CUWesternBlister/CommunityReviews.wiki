@@ -9,15 +9,15 @@
 > * Ski Boot Size Field = "ski boot size"
 ## "Container Class" conventions (under advanced options):
 * type (css class): {title, testingConditions, multipleChoice, testimony}
-> * text field's admin field label = "testimony"
-> * multiple choice field's admin field label = "multipleChoice"
-> * checkbox field's admin field label = "testingConditions"
+> * text field's "Container Class" = "testimony"
+> * multiple choice field's "Container Class" = "multipleChoice"
+> * checkbox field's "Container Class" = "testingConditions"
 * if title question: title_position# 
-> * length question admin field label = "title_3" 
-> * model-year question admin field label = "title_4"
+> * length question "Container Class" = "title_3" 
+> * model-year question "Container Class" = "title_4"
 * if the title question is a conditional question: title_position#_conditional
-> * for brand title admin field label: "title_1_conditionalBrand" 
-> * for product title admin field label: "title_2_conditionalProduct"
+> * for brand title "Container Class": "title_1_conditionalBrand" 
+> * for product title "Container Class": "title_2_conditionalProduct"
 **The "Container Class" is an admin input to specify custom styling, which is what we are doing by entering the name of our CSS class in this input.**
 ## "Name Attribute" convention
 This fix requires the following updates to code and fluent forms: 
