@@ -17,4 +17,4 @@
 * if the title question is a conditional question: title_position#_conditional
 > * for brand title admin field label: "title_1_conditionalBrand" 
 > * for product title admin field label: "title_2_conditionalProduct"
-### The "Container Class" is an admin input to specify custom styling, which is what we are doing by putting the name of our CSS class in this input. 
+### The "Container Class" is an admin input to specify custom styling, which is what we are doing by entering the name of our CSS class in this input. 
