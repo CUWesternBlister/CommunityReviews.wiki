@@ -18,6 +18,7 @@
 * if the title question is a conditional question: title_position#_conditional
 > * for brand title "Container Class": "title_1_conditionalBrand" 
 > * for product title "Container Class": "title_2_conditionalProduct"
+
 **The "Container Class" is an admin input to specify custom styling, which is what we are doing by entering the name of our CSS class in this input.**
 ## "Name Attribute" convention
 This fix requires the following updates to code and fluent forms: 
