@@ -1,7 +1,7 @@
 # Creating a new fluent form for blister community reviews.
 ## "Admin Field Label" conventions
 * input the version/wording of the question you want to be displayed above the answer to the question on the review/custom post.
-* For the title questions make this input with the following (these will not display on review, but are useful for debugging and formating the title):
+* For the title questions make this input with the following (these will not display on review, but are useful for metadata and formatting the title):
 > * Brand Field(s) = "brand"
 > * Product Field(s) = "product"
 > * Model-Year Field = "model-year"
