@@ -5,8 +5,8 @@
 > * Brand Field(s) = "brand"
 > * Product Field(s) = "product"
 > * Model-Year Field = "model-year"
-> * Ski Length Field = "ski length"
-> * Ski Boot Size Field = "ski boot size"
+> * Ski Length or Snowboard Length Field = "length"
+> * Ski Boot Size Field = "boot size"
 ## "Container Class" conventions (under advanced options):
 * type (css class): {title, testingConditions, multipleChoice, testimony}
 > * text field's "Container Class" = "testimony"
