@@ -27,6 +27,7 @@ This fix requires the following updates to code and fluent forms:
 * If adding a field/question, just let the fluent form auto-generate this field.
 > * Best to make corrections, then add fields so that there are no conflicting name_attributes.
 
-**The Ski review form on the other repository is up to date and a good reference.**
-
 **Of each form, the brand dropdown needs to have the "Name Attribute" = "dropdown", and the product dropdown needs the "Name Attribute" = "dropdown_2". This just means they need to be the first two dropdowns for the easy conditional setup.**
+
+###The Ski review form on the other repository is up to date and a good reference.**
+
