@@ -23,7 +23,7 @@
 ## "Name Attribute" convention (under advanced options)
 This fix requires the following updates to code and fluent forms: 
 * if correcting an existing fluent form, then all of the "Name Attribute" inputs of the fluent form fields need to be replaced with the fluent form "Name Attribute" input convention, 
-> * Legend/guide for this naming convention: [https://docs.google.com/spreadsheets/d/1ZuUI082WjqrmtPF_E4CzjK4bUR8O4vPnCk2sT5eEePM/edit?usp=sharing](url) 
+> * Legend/guide for this naming convention: https://docs.google.com/spreadsheets/d/1ZuUI082WjqrmtPF_E4CzjK4bUR8O4vPnCk2sT5eEePM/edit?usp=sharing 
 * If adding a field/question, just let the fluent form auto-generate this field.
 > * Best to make corrections, then add fields so that there are no conflicting name_attributes.
 
