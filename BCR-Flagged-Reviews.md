@@ -8,8 +8,8 @@ On denial, this review post will be flagged as denied (2) which means that the b
 2. select a radio button that corresponds to the review you want to work with. Next to the radio should be the id of the review, category info, brand info, product info, and a link to the review (to help decide if this is a legit product).
 3. After selecting a radio, press the "Load Flagged Review" button at the bottom of the radios, so that the brand and product load into the fill-in dropdowns at the top.
 4. the fill-in dropdowns should have the loaded brand and product of the selected review. 
-- The brand drop-down shows all of the brands so you can try to match the correct brand or you can type in the correct brand if there is an issue with the brand.   
-- This is the same with the product fill-in dropdown.
+> - The brand drop-down shows all of the brands so you can try to match the correct brand or you can type in the correct brand if there is an issue with the brand.   
+> - This is the same with the product fill-in dropdown.
 5. Once you have made corrections and are okay with the brand and product, then you can hit approve. If do not like the brand and/or product then you can hit deny.
 6. This page should reload and the review you were working with should be gone.  
 
